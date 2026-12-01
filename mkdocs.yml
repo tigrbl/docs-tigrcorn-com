@@ -1,10 +1,14 @@
 site_name: Tigrcorn Docs
-site_url: https://docs.tigrcorn.com
+site_url: https://docs.tigrcorn.com/
+site_description: Operator documentation for the Tigrcorn ASGI3 Python web server.
+hooks:
+  - scripts/discovery.py
 repo_url: https://github.com/tigrbl/tigrcorn-com
 repo_name: tigrbl/tigrcorn-com
 copyright: Copyright &copy; 2025 Swarmauri
 
 theme:
+  custom_dir: overrides
   name: material
   palette:
     - scheme: slate
